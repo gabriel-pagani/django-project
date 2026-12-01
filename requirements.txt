@@ -9,7 +9,7 @@ django-otp==1.7.5
 django-reversion==6.5.2
 qrcode==8.2
 gunicorn==27.0.1
-packaging==26.3
+packaging==26.4
 psycopg2==2.9.13
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
